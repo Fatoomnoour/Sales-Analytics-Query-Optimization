@@ -5,7 +5,7 @@ A comprehensive SQL-based analytics project focused on building a robust Sales D
 ### 🎥 Project Walkthrough & Demo
 Below is a video demonstration of the Sales Analytics queries in action, showcasing the data transformation and reporting logic:
 
-<video src="https://github.com/user-attachments/assets/3cb96933-c4c3-4711-a1f5-0fd84c2efa8e" controls="controls" style="max-width: 100%; border-radius: 10px;">
+<video src="https://github.com/Fatoomnoour/Sales-Analytics-Query-Optimization/issues/1#issue-4188423486" controls="controls" style="max-width: 100%; border-radius: 10px;">
   Your browser does not support the video tag.
 </video>
 
