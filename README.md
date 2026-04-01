@@ -2,7 +2,14 @@
 
 ## 📌 Project Overview
 A comprehensive SQL-based analytics project focused on building a robust Sales Database using **SQL Server (T-SQL)**. The project transforms raw sales data into actionable business insights using advanced querying techniques.
+### 🎥 Project Walkthrough & Demo
+Below is a video demonstration of the Sales Analytics queries in action, showcasing the data transformation and reporting logic:
 
+<video src="https://github.com/user-attachments/assets/3cb96933-c4c3-4711-a1f5-0fd84c2efa8e" controls="controls" style="max-width: 100%; border-radius: 10px;">
+  Your browser does not support the video tag.
+</video>
+
+---
 ## 📋 Definitions & Assumptions
 * **Completed Order:** Any order with a status of `'shipped'` or `'delivered'`.
 * **Revenue Formula:** Calculated as `SUM(quantity * unit_price * (1 - discount_rate))`.
